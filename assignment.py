@@ -26,14 +26,14 @@ class Rectangle:
 # Exercise 3
 class Counter:
     def __init__(self):
-        self.count=0
+        self.Count=0
     def Increase(self):
-        self.count+=1
+        self.Count+=1
     def Decrease(self):
-        if self.count>0:
-            self.count -= 1
+        if self.Count>0:
+            self.Count -= 1
     def Reset(self):
-        self.count=0
+        self.Count=0
 # Exercise 4
 class Student:
     def __init__(self, pName, pScore):
@@ -54,6 +54,8 @@ class Student:
             return "C"
         else:
             return "U"
+    def Report(self):
+        return f"{self.Name} scored {self.Score} ({self.Grade()}"
 
 # Exercise 5
 class BankAccount:
@@ -61,12 +63,12 @@ class BankAccount:
         self.Owner=pOwner
         self.Balance=0
     def Deposit(self,pAmount):
-        if self.Balance>0:
+        if pAmount>0:
             self.Balance+=pAmount
             return True
         return False
     def Withdraw(self,pAmount):
-        if self.Balance>0 and self.Balance>=pAmount:
+        if pAmount> 0 and self.Balance>=pAmount:
             self.Balance -= pAmount
             return True
         return False
