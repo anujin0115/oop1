@@ -55,7 +55,7 @@ class Student:
         else:
             return "U"
     def Report(self):
-        return f"{self.Name} scored {self.Score} ({self.Grade())}"
+        return f"{self.Name} scored {self.Score} ({self.Grade()})"
 
 # Exercise 5
 class BankAccount:
